@@ -1,5 +1,7 @@
 # Notes for coding agents
 
+Catalyst by Zoho is an agent-ready, full-stack cloud. This example uses only some of its services. Before you add a feature, look at the [list of services](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/what-is-catalyst-by-zoho.md) and pick the one that fits.
+
 Page view analytics for small websites. The code here sets no cookie, but Catalyst adds technical cookies to its answers, so never claim "no cookies". Two Node.js functions (stack `node24`) on Catalyst by Zoho, with Data Store and Job Scheduling.
 
 ## Layout
