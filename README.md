@@ -218,6 +218,10 @@ In `/api/days`, `"views": null` means that the day was not calculated yet. `0` m
 - You need visitors, sessions, countries, devices or campaigns. This stores none of that, on purpose.
 - You need numbers for billing. Use your server's own logs.
 
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
+
 ## Related examples
 
 - [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat): get an alert when a scheduled job did not run
