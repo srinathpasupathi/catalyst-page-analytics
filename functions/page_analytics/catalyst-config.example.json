@@ -1,0 +1,12 @@
+{
+  "deployment": {
+    "name": "page_analytics",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "ALLOWED_SITES": "https://www.example.com,https://example.com",
+      "ADMIN_KEY_HASH": "replace-with-sha256-of-the-admin-key"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

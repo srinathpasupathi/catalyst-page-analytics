@@ -1,0 +1,8 @@
+{
+  "deployment": {
+    "name": "daily_totals",
+    "stack": "node24",
+    "type": "job"
+  },
+  "execution": { "main": "index.js" }
+}

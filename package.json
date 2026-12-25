@@ -1,0 +1,13 @@
+{
+  "name": "catalyst-page-analytics",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/page_analytics && npm ci --prefix functions/daily_totals",
+    "test": "node --test test/*.test.js",
+    "dev": "node test/run-local.js",
+    "new-admin-key": "node scripts/new-admin-key.js"
+  }
+}

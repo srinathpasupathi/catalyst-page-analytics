@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["page_analytics", "daily_totals"],
+    "ignore": [],
+    "source": "functions"
+  }
+}
