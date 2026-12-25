@@ -146,7 +146,7 @@ You also need a Catalyst project and the Catalyst CLI (`npm install -g zcatalyst
    | `ALLOWED_SITES` | Your websites, separated by commas. Each one exactly as in the browser, with `https://` and without a slash at the end. `www.example.com` and `example.com` are two sites |
    | `ADMIN_KEY_HASH` | SHA-256 of the admin key. If it is missing or malformed, the dashboard data answers 503 |
 
-3. Link the folder and deploy. Keep the existing `catalyst.json` if the CLI asks. Note the URL of `page_analytics`.
+3. Link the folder and deploy. Check afterwards that the content of `catalyst.json` is unchanged. Note the URL of `page_analytics`. The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
 
    ```bash
    catalyst init --org YOUR_ORG_ID -p YOUR_PROJECT_ID -ni
