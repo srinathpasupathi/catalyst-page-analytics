@@ -218,6 +218,15 @@ In `/api/days`, `"views": null` means that the day was not calculated yet. `0` m
 - You need visitors, sessions, countries, devices or campaigns. This stores none of that, on purpose.
 - You need numbers for billing. Use your server's own logs.
 
+## Related examples
+
+- [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat): get an alert when a scheduled job did not run
+- [catalyst-feed-digest](https://github.com/srinathpasupathi/catalyst-feed-digest): read RSS and Atom feeds and make one digest a day
+- [catalyst-scheduled-reports](https://github.com/srinathpasupathi/catalyst-scheduled-reports): email a daily or weekly report from a table, once per period
+- [catalyst-slack-slow-command](https://github.com/srinathpasupathi/catalyst-slack-slow-command): answer a Slack command at once and post the result later
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
+
 ## License
 
 MIT
